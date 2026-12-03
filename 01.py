@@ -1,5 +1,6 @@
 from typing import Dict
 
+# todo split up into two parts and use the timer module to time it
 def find_most_common(d: Dict[str, int]) -> int:
     largest_container = None
     largest_container_count = None
