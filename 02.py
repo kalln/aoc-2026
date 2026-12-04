@@ -55,6 +55,4 @@ def part2():
     return calculate_total_distance(new_path)
     
 
-print("Day 2\n---")
-timer.BenchmarkTimer(part1, prefix_str="Part 1: ")
-timer.BenchmarkTimer(part2, prefix_str="Part 2: ")
+timer.BenchmarkTimer(part1, part2, day=2)
